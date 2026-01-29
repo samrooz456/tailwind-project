@@ -1,3 +1,4 @@
+import Rightcard from "./Rightcard";
 
 
 
@@ -5,13 +6,18 @@
 
 
 
-const Right=()=>{
+const Right=(props)=>{
 
 
     return(
-        <div className="h-full w-3/4 bg-blue-600">
+        <div id="rig" className="h-full p-4 w-3/4 flex flex-nowrap gap-10 overflow-x-auto rounded-4xl ">
+        {
+            props.user.map((el,idx)=>{
+                return <Rightcard key={idx} id={idx+1} img={el.img} ta={el.tag} color={el.color} />
+            })
+        }
         
-        right
+        
         </div>
     )
 }

@@ -3,12 +3,12 @@ import Center from "./Center";
 
 
 
-const Section1=()=>{
+const Section1=(props)=>{
 
 return(
     <div className="h-screen w-full " >
      <Navbar />
-     <Center />
+     <Center user={props.user} />
     </div>
 )
 

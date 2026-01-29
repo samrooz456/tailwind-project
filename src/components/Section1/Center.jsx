@@ -3,12 +3,11 @@ import Right from "./Right"
 
 
 
-const Center=()=>{
-
+const Center=(props)=>{
     return(
         <div className="h-[90vh] py-10 px-16 flex items-center gap-10 ">
            <Left />
-           <Right />
+           <Right user={props.user} />
         </div>
     )
 }
